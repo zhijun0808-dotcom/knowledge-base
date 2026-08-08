@@ -11,13 +11,14 @@
             "id": "1a0dfa6b9c94b805",
             "type": "leaf",
             "state": {
-              "type": "bases",
+              "type": "markdown",
               "state": {
-                "file": "卡片库.base",
-                "viewName": "表格"
+                "file": "结构笔记/📌经济学.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-table",
-              "title": "卡片库"
+              "icon": "lucide-file",
+              "title": "📌经济学"
             }
           }
         ]
@@ -95,7 +96,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "卡片库.base",
+                "file": "结构笔记/📌经济学.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -183,6 +184,7 @@
   },
   "active": "1a0dfa6b9c94b805",
   "lastOpenFiles": [
+    "卡片库.base",
     "卡片/美洲金银稀少不是贫乏——活资本胜过死资本.md",
     "卡片/战时临时税变成永久税——公债的路径依赖.md",
     "卡片/公债的清偿终归是倒账——明言赖账或假偿还.md",
@@ -208,8 +210,6 @@
     "卡片/运河税归私人公路税归公家——维修激励取决于断收风险.md",
     "卡片/政府费用按受益者分摊——通行税是最公平的工程收费.md",
     "卡片/服从的四个根源——财产与门第铸成权威.md",
-    "卡片/司法曾是可收买的敛财工具——礼物大小决定公道多少.md",
-    "卡片库.base",
     "时间、不确定性和风险都有价格——利率/投机/库存",
     "时间、不确定性和风险都有价格——利率/投机",
     "时间、不确定性和风险都有价格——利率",
