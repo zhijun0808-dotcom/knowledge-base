@@ -8,3 +8,6 @@ views:
       - file.ctime
       - file.mtime
       - tags
+    sort:
+      - property: file.mtime
+        direction: DESC
