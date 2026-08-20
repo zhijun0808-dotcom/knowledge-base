@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "结构笔记/📌逻辑哲学论.md",
+                "file": "卡片/1 世界是事实的总体，不是事物的总体.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "📌逻辑哲学论"
+              "title": "1 世界是事实的总体，不是事物的总体"
             }
           }
         ]
@@ -96,7 +96,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "结构笔记/📌逻辑哲学论.md",
+                "file": "卡片/1 世界是事实的总体，不是事物的总体.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -184,8 +184,8 @@
   },
   "active": "a03f8896ade12007",
   "lastOpenFiles": [
-    "卡片/3.01 真思想的总体是世界的图像.md",
     "结构笔记/📌逻辑哲学论.md",
+    "卡片/3.01 真思想的总体是世界的图像.md",
     "卡片/3.001 原子事实是可思考的.md",
     "卡片/3 事实的逻辑图像是思想.md",
     "结构笔记/📌经济学.md",
